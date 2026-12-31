@@ -1,0 +1,41 @@
+
+Passo a passo para configurar o projeto
+
+1. Crie o ambiente virtual no Conda:
+No mesmo terminal em que você está, execute o comando abaixo (você pode usar Python 3.11 ou 3.12):bash
+conda create -n alura_space python=3.11
+Use o código com cuidado.
+(Digite y e pressione Enter quando pedir confirmação).
+2. Ative o ambiente criado:bash
+conda activate alura_space
+Use o código com cuidado.
+O início da linha do terminal mudará de (base) para (alura_space).
+3. Instale as dependências do projeto:
+	• Se houver um arquivo requirements.txt na pasta do projeto, instale tudo de uma vez:bash
+pip install -r requirements.txt
+Use o código com cuidado.
+	• Caso não haja esse arquivo, instale manualmente o Django (e o Pillow, caso o projeto trabalhe com upload de imagens da galeria):bash
+pip install django pillow
+Use o código com cuidado.
+4. Configure o PyCharm para usar esse ambiente:
+Como você está na pasta PycharmProjects, se for rodar o código pela interface do PyCharm:
+	• Vá em File > Settings (ou Ctrl + Alt + S).
+	• Acesse Project: alura_space > Python Interpreter.
+	• Clique em Add Interpreter > Add Local Interpreter...
+	• Escolha Conda Environment no menu esquerdo, selecione Use existing environment e aponte para o ambiente alura_space criado.
+
+
+1. Instale o pip especificamente dentro do ambiente alura_space:
+Com o ambiente (alura_space) ativo no terminal, rode:bash
+conda install pip
+Use o código com cuidado.
+(Confirme com y quando solicitado).
+2. Atualize o caminho do terminal e verifique a versão:
+Rode os comandos abaixo para garantir que o terminal passe a usar o Python/pip novos:bash
+hash -r
+python -m pip --version
+Use o código com cuidado.
+(A saída deve mostrar algo como python 3.11 e um caminho dentro da pasta miniconda3 ou anaconda3).
+3. Instale as dependências usando python -m pip:
+Usar python -m pip garante 100% que você está usando o instalador do Python ativo no ambiente Conda:bash
+python -m pip install -r requirements.txt
